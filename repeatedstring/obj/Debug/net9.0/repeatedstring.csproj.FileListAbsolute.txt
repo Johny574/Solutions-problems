@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\repeatedstring\bin\Debug\net9.0\repeatedstring.exe
+c:\Users\johny\Projects\repeatedstring\bin\Debug\net9.0\repeatedstring.deps.json
+c:\Users\johny\Projects\repeatedstring\bin\Debug\net9.0\repeatedstring.runtimeconfig.json
+c:\Users\johny\Projects\repeatedstring\bin\Debug\net9.0\repeatedstring.dll
+c:\Users\johny\Projects\repeatedstring\bin\Debug\net9.0\repeatedstring.pdb
+c:\Users\johny\Projects\repeatedstring\obj\Debug\net9.0\repeatedstring.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\repeatedstring\obj\Debug\net9.0\repeatedstring.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\repeatedstring\obj\Debug\net9.0\repeatedstring.AssemblyInfo.cs
+c:\Users\johny\Projects\repeatedstring\obj\Debug\net9.0\repeatedstring.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\repeatedstring\obj\Debug\net9.0\repeatedstring.dll
+c:\Users\johny\Projects\repeatedstring\obj\Debug\net9.0\refint\repeatedstring.dll
+c:\Users\johny\Projects\repeatedstring\obj\Debug\net9.0\repeatedstring.pdb
+c:\Users\johny\Projects\repeatedstring\obj\Debug\net9.0\repeatedstring.genruntimeconfig.cache
+c:\Users\johny\Projects\repeatedstring\obj\Debug\net9.0\ref\repeatedstring.dll

@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\HashTables\bin\Debug\net9.0\HashTables.exe
+c:\Users\johny\Projects\HashTables\bin\Debug\net9.0\HashTables.deps.json
+c:\Users\johny\Projects\HashTables\bin\Debug\net9.0\HashTables.runtimeconfig.json
+c:\Users\johny\Projects\HashTables\bin\Debug\net9.0\HashTables.dll
+c:\Users\johny\Projects\HashTables\bin\Debug\net9.0\HashTables.pdb
+c:\Users\johny\Projects\HashTables\obj\Debug\net9.0\HashTables.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\HashTables\obj\Debug\net9.0\HashTables.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\HashTables\obj\Debug\net9.0\HashTables.AssemblyInfo.cs
+c:\Users\johny\Projects\HashTables\obj\Debug\net9.0\HashTables.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\HashTables\obj\Debug\net9.0\HashTables.dll
+c:\Users\johny\Projects\HashTables\obj\Debug\net9.0\refint\HashTables.dll
+c:\Users\johny\Projects\HashTables\obj\Debug\net9.0\HashTables.pdb
+c:\Users\johny\Projects\HashTables\obj\Debug\net9.0\HashTables.genruntimeconfig.cache
+c:\Users\johny\Projects\HashTables\obj\Debug\net9.0\ref\HashTables.dll

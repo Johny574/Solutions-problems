@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\sherlockandsquares\bin\Debug\net9.0\sherlockandsquares.exe
+c:\Users\johny\Projects\sherlockandsquares\bin\Debug\net9.0\sherlockandsquares.deps.json
+c:\Users\johny\Projects\sherlockandsquares\bin\Debug\net9.0\sherlockandsquares.runtimeconfig.json
+c:\Users\johny\Projects\sherlockandsquares\bin\Debug\net9.0\sherlockandsquares.dll
+c:\Users\johny\Projects\sherlockandsquares\bin\Debug\net9.0\sherlockandsquares.pdb
+c:\Users\johny\Projects\sherlockandsquares\obj\Debug\net9.0\sherlockandsquares.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\sherlockandsquares\obj\Debug\net9.0\sherlockandsquares.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\sherlockandsquares\obj\Debug\net9.0\sherlockandsquares.AssemblyInfo.cs
+c:\Users\johny\Projects\sherlockandsquares\obj\Debug\net9.0\sherlockandsquares.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\sherlockandsquares\obj\Debug\net9.0\sherlockandsquares.dll
+c:\Users\johny\Projects\sherlockandsquares\obj\Debug\net9.0\refint\sherlockandsquares.dll
+c:\Users\johny\Projects\sherlockandsquares\obj\Debug\net9.0\sherlockandsquares.pdb
+c:\Users\johny\Projects\sherlockandsquares\obj\Debug\net9.0\sherlockandsquares.genruntimeconfig.cache
+c:\Users\johny\Projects\sherlockandsquares\obj\Debug\net9.0\ref\sherlockandsquares.dll

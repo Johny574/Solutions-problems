@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\Interview\bin\Debug\net9.0\Interview.exe
+C:\Users\johny\Projects\Interview\bin\Debug\net9.0\Interview.deps.json
+C:\Users\johny\Projects\Interview\bin\Debug\net9.0\Interview.runtimeconfig.json
+c:\Users\johny\Projects\Interview\bin\Debug\net9.0\Interview.dll
+c:\Users\johny\Projects\Interview\bin\Debug\net9.0\Interview.pdb
+c:\Users\johny\Projects\Interview\obj\Debug\net9.0\Interview.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\Interview\obj\Debug\net9.0\Interview.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\Interview\obj\Debug\net9.0\Interview.AssemblyInfo.cs
+c:\Users\johny\Projects\Interview\obj\Debug\net9.0\Interview.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\Interview\obj\Debug\net9.0\Interview.dll
+c:\Users\johny\Projects\Interview\obj\Debug\net9.0\refint\Interview.dll
+c:\Users\johny\Projects\Interview\obj\Debug\net9.0\Interview.pdb
+C:\Users\johny\Projects\Interview\obj\Debug\net9.0\Interview.genruntimeconfig.cache
+C:\Users\johny\Projects\Interview\obj\Debug\net9.0\ref\Interview.dll

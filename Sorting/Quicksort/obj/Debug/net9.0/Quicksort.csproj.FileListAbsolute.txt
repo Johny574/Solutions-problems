@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\Algorithms\Quicksort\bin\Debug\net9.0\Quicksort.exe
+C:\Users\johny\Projects\Algorithms\Quicksort\bin\Debug\net9.0\Quicksort.deps.json
+C:\Users\johny\Projects\Algorithms\Quicksort\bin\Debug\net9.0\Quicksort.runtimeconfig.json
+c:\Users\johny\Projects\Algorithms\Quicksort\bin\Debug\net9.0\Quicksort.dll
+c:\Users\johny\Projects\Algorithms\Quicksort\bin\Debug\net9.0\Quicksort.pdb
+c:\Users\johny\Projects\Algorithms\Quicksort\obj\Debug\net9.0\Quicksort.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\Algorithms\Quicksort\obj\Debug\net9.0\Quicksort.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\Algorithms\Quicksort\obj\Debug\net9.0\Quicksort.AssemblyInfo.cs
+c:\Users\johny\Projects\Algorithms\Quicksort\obj\Debug\net9.0\Quicksort.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\Algorithms\Quicksort\obj\Debug\net9.0\Quicksort.dll
+c:\Users\johny\Projects\Algorithms\Quicksort\obj\Debug\net9.0\refint\Quicksort.dll
+c:\Users\johny\Projects\Algorithms\Quicksort\obj\Debug\net9.0\Quicksort.pdb
+C:\Users\johny\Projects\Algorithms\Quicksort\obj\Debug\net9.0\Quicksort.genruntimeconfig.cache
+C:\Users\johny\Projects\Algorithms\Quicksort\obj\Debug\net9.0\ref\Quicksort.dll

@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\cutthesticks\bin\Debug\net9.0\cutthesticks.exe
+c:\Users\johny\Projects\cutthesticks\bin\Debug\net9.0\cutthesticks.deps.json
+c:\Users\johny\Projects\cutthesticks\bin\Debug\net9.0\cutthesticks.runtimeconfig.json
+c:\Users\johny\Projects\cutthesticks\bin\Debug\net9.0\cutthesticks.dll
+c:\Users\johny\Projects\cutthesticks\bin\Debug\net9.0\cutthesticks.pdb
+c:\Users\johny\Projects\cutthesticks\obj\Debug\net9.0\cutthesticks.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\cutthesticks\obj\Debug\net9.0\cutthesticks.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\cutthesticks\obj\Debug\net9.0\cutthesticks.AssemblyInfo.cs
+c:\Users\johny\Projects\cutthesticks\obj\Debug\net9.0\cutthesticks.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\cutthesticks\obj\Debug\net9.0\cutthesticks.dll
+c:\Users\johny\Projects\cutthesticks\obj\Debug\net9.0\refint\cutthesticks.dll
+c:\Users\johny\Projects\cutthesticks\obj\Debug\net9.0\cutthesticks.pdb
+c:\Users\johny\Projects\cutthesticks\obj\Debug\net9.0\cutthesticks.genruntimeconfig.cache
+c:\Users\johny\Projects\cutthesticks\obj\Debug\net9.0\ref\cutthesticks.dll

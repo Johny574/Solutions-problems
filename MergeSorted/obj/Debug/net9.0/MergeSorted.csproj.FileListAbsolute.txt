@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\MergeSorted\bin\Debug\net9.0\MergeSorted.exe
+c:\Users\johny\Projects\MergeSorted\bin\Debug\net9.0\MergeSorted.deps.json
+c:\Users\johny\Projects\MergeSorted\bin\Debug\net9.0\MergeSorted.runtimeconfig.json
+c:\Users\johny\Projects\MergeSorted\bin\Debug\net9.0\MergeSorted.dll
+c:\Users\johny\Projects\MergeSorted\bin\Debug\net9.0\MergeSorted.pdb
+c:\Users\johny\Projects\MergeSorted\obj\Debug\net9.0\MergeSorted.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\MergeSorted\obj\Debug\net9.0\MergeSorted.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\MergeSorted\obj\Debug\net9.0\MergeSorted.AssemblyInfo.cs
+c:\Users\johny\Projects\MergeSorted\obj\Debug\net9.0\MergeSorted.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\MergeSorted\obj\Debug\net9.0\MergeSorted.dll
+c:\Users\johny\Projects\MergeSorted\obj\Debug\net9.0\refint\MergeSorted.dll
+c:\Users\johny\Projects\MergeSorted\obj\Debug\net9.0\MergeSorted.pdb
+c:\Users\johny\Projects\MergeSorted\obj\Debug\net9.0\MergeSorted.genruntimeconfig.cache
+c:\Users\johny\Projects\MergeSorted\obj\Debug\net9.0\ref\MergeSorted.dll

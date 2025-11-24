@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\kaprekarnumbers\bin\Debug\net9.0\kaprekarnumbers.exe
+c:\Users\johny\Projects\kaprekarnumbers\bin\Debug\net9.0\kaprekarnumbers.deps.json
+c:\Users\johny\Projects\kaprekarnumbers\bin\Debug\net9.0\kaprekarnumbers.runtimeconfig.json
+c:\Users\johny\Projects\kaprekarnumbers\bin\Debug\net9.0\kaprekarnumbers.dll
+c:\Users\johny\Projects\kaprekarnumbers\bin\Debug\net9.0\kaprekarnumbers.pdb
+c:\Users\johny\Projects\kaprekarnumbers\obj\Debug\net9.0\kaprekarnumbers.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\kaprekarnumbers\obj\Debug\net9.0\kaprekarnumbers.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\kaprekarnumbers\obj\Debug\net9.0\kaprekarnumbers.AssemblyInfo.cs
+c:\Users\johny\Projects\kaprekarnumbers\obj\Debug\net9.0\kaprekarnumbers.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\kaprekarnumbers\obj\Debug\net9.0\kaprekarnumbers.dll
+c:\Users\johny\Projects\kaprekarnumbers\obj\Debug\net9.0\refint\kaprekarnumbers.dll
+c:\Users\johny\Projects\kaprekarnumbers\obj\Debug\net9.0\kaprekarnumbers.pdb
+c:\Users\johny\Projects\kaprekarnumbers\obj\Debug\net9.0\kaprekarnumbers.genruntimeconfig.cache
+c:\Users\johny\Projects\kaprekarnumbers\obj\Debug\net9.0\ref\kaprekarnumbers.dll

@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\taumandbday\bin\Debug\net9.0\taumandbday.exe
+c:\Users\johny\Projects\taumandbday\bin\Debug\net9.0\taumandbday.deps.json
+c:\Users\johny\Projects\taumandbday\bin\Debug\net9.0\taumandbday.runtimeconfig.json
+c:\Users\johny\Projects\taumandbday\bin\Debug\net9.0\taumandbday.dll
+c:\Users\johny\Projects\taumandbday\bin\Debug\net9.0\taumandbday.pdb
+c:\Users\johny\Projects\taumandbday\obj\Debug\net9.0\taumandbday.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\taumandbday\obj\Debug\net9.0\taumandbday.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\taumandbday\obj\Debug\net9.0\taumandbday.AssemblyInfo.cs
+c:\Users\johny\Projects\taumandbday\obj\Debug\net9.0\taumandbday.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\taumandbday\obj\Debug\net9.0\taumandbday.dll
+c:\Users\johny\Projects\taumandbday\obj\Debug\net9.0\refint\taumandbday.dll
+c:\Users\johny\Projects\taumandbday\obj\Debug\net9.0\taumandbday.pdb
+c:\Users\johny\Projects\taumandbday\obj\Debug\net9.0\taumandbday.genruntimeconfig.cache
+c:\Users\johny\Projects\taumandbday\obj\Debug\net9.0\ref\taumandbday.dll

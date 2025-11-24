@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\LibraryFine\bin\Debug\net9.0\LibraryFine.exe
+C:\Users\johny\Projects\LibraryFine\bin\Debug\net9.0\LibraryFine.deps.json
+C:\Users\johny\Projects\LibraryFine\bin\Debug\net9.0\LibraryFine.runtimeconfig.json
+c:\Users\johny\Projects\LibraryFine\bin\Debug\net9.0\LibraryFine.dll
+c:\Users\johny\Projects\LibraryFine\bin\Debug\net9.0\LibraryFine.pdb
+c:\Users\johny\Projects\LibraryFine\obj\Debug\net9.0\LibraryFine.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\LibraryFine\obj\Debug\net9.0\LibraryFine.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\LibraryFine\obj\Debug\net9.0\LibraryFine.AssemblyInfo.cs
+c:\Users\johny\Projects\LibraryFine\obj\Debug\net9.0\LibraryFine.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\LibraryFine\obj\Debug\net9.0\LibraryFine.dll
+c:\Users\johny\Projects\LibraryFine\obj\Debug\net9.0\refint\LibraryFine.dll
+c:\Users\johny\Projects\LibraryFine\obj\Debug\net9.0\LibraryFine.pdb
+C:\Users\johny\Projects\LibraryFine\obj\Debug\net9.0\LibraryFine.genruntimeconfig.cache
+C:\Users\johny\Projects\LibraryFine\obj\Debug\net9.0\ref\LibraryFine.dll

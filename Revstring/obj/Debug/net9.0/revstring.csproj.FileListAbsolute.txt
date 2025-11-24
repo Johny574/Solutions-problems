@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\revstring\bin\Debug\net9.0\revstring.exe
+c:\Users\johny\Projects\revstring\bin\Debug\net9.0\revstring.deps.json
+c:\Users\johny\Projects\revstring\bin\Debug\net9.0\revstring.runtimeconfig.json
+c:\Users\johny\Projects\revstring\bin\Debug\net9.0\revstring.dll
+c:\Users\johny\Projects\revstring\bin\Debug\net9.0\revstring.pdb
+c:\Users\johny\Projects\revstring\obj\Debug\net9.0\revstring.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\revstring\obj\Debug\net9.0\revstring.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\revstring\obj\Debug\net9.0\revstring.AssemblyInfo.cs
+c:\Users\johny\Projects\revstring\obj\Debug\net9.0\revstring.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\revstring\obj\Debug\net9.0\revstring.dll
+c:\Users\johny\Projects\revstring\obj\Debug\net9.0\refint\revstring.dll
+c:\Users\johny\Projects\revstring\obj\Debug\net9.0\revstring.pdb
+c:\Users\johny\Projects\revstring\obj\Debug\net9.0\revstring.genruntimeconfig.cache
+c:\Users\johny\Projects\revstring\obj\Debug\net9.0\ref\revstring.dll

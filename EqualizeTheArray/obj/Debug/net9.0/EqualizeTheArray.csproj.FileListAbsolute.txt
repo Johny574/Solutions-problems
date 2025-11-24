@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\EqualizeTheArray\bin\Debug\net9.0\EqualizeTheArray.exe
+c:\Users\johny\Projects\EqualizeTheArray\bin\Debug\net9.0\EqualizeTheArray.deps.json
+c:\Users\johny\Projects\EqualizeTheArray\bin\Debug\net9.0\EqualizeTheArray.runtimeconfig.json
+c:\Users\johny\Projects\EqualizeTheArray\bin\Debug\net9.0\EqualizeTheArray.dll
+c:\Users\johny\Projects\EqualizeTheArray\bin\Debug\net9.0\EqualizeTheArray.pdb
+c:\Users\johny\Projects\EqualizeTheArray\obj\Debug\net9.0\EqualizeTheArray.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\EqualizeTheArray\obj\Debug\net9.0\EqualizeTheArray.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\EqualizeTheArray\obj\Debug\net9.0\EqualizeTheArray.AssemblyInfo.cs
+c:\Users\johny\Projects\EqualizeTheArray\obj\Debug\net9.0\EqualizeTheArray.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\EqualizeTheArray\obj\Debug\net9.0\EqualizeTheArray.dll
+c:\Users\johny\Projects\EqualizeTheArray\obj\Debug\net9.0\refint\EqualizeTheArray.dll
+c:\Users\johny\Projects\EqualizeTheArray\obj\Debug\net9.0\EqualizeTheArray.pdb
+c:\Users\johny\Projects\EqualizeTheArray\obj\Debug\net9.0\EqualizeTheArray.genruntimeconfig.cache
+c:\Users\johny\Projects\EqualizeTheArray\obj\Debug\net9.0\ref\EqualizeTheArray.dll

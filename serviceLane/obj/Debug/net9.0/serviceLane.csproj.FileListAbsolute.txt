@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\serviceLane\bin\Debug\net9.0\serviceLane.exe
+c:\Users\johny\Projects\serviceLane\bin\Debug\net9.0\serviceLane.deps.json
+c:\Users\johny\Projects\serviceLane\bin\Debug\net9.0\serviceLane.runtimeconfig.json
+c:\Users\johny\Projects\serviceLane\bin\Debug\net9.0\serviceLane.dll
+c:\Users\johny\Projects\serviceLane\bin\Debug\net9.0\serviceLane.pdb
+c:\Users\johny\Projects\serviceLane\obj\Debug\net9.0\serviceLane.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\serviceLane\obj\Debug\net9.0\serviceLane.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\serviceLane\obj\Debug\net9.0\serviceLane.AssemblyInfo.cs
+c:\Users\johny\Projects\serviceLane\obj\Debug\net9.0\serviceLane.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\serviceLane\obj\Debug\net9.0\serviceLane.dll
+c:\Users\johny\Projects\serviceLane\obj\Debug\net9.0\refint\serviceLane.dll
+c:\Users\johny\Projects\serviceLane\obj\Debug\net9.0\serviceLane.pdb
+c:\Users\johny\Projects\serviceLane\obj\Debug\net9.0\serviceLane.genruntimeconfig.cache
+c:\Users\johny\Projects\serviceLane\obj\Debug\net9.0\ref\serviceLane.dll

@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\Solutions\Stockfish\bin\Debug\net9.0\Stockfish.exe
+C:\Users\johny\Projects\Solutions\Stockfish\bin\Debug\net9.0\Stockfish.deps.json
+C:\Users\johny\Projects\Solutions\Stockfish\bin\Debug\net9.0\Stockfish.runtimeconfig.json
+c:\Users\johny\Projects\Solutions\Stockfish\bin\Debug\net9.0\Stockfish.dll
+c:\Users\johny\Projects\Solutions\Stockfish\bin\Debug\net9.0\Stockfish.pdb
+c:\Users\johny\Projects\Solutions\Stockfish\obj\Debug\net9.0\Stockfish.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\Solutions\Stockfish\obj\Debug\net9.0\Stockfish.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\Solutions\Stockfish\obj\Debug\net9.0\Stockfish.AssemblyInfo.cs
+c:\Users\johny\Projects\Solutions\Stockfish\obj\Debug\net9.0\Stockfish.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\Solutions\Stockfish\obj\Debug\net9.0\Stockfish.dll
+c:\Users\johny\Projects\Solutions\Stockfish\obj\Debug\net9.0\refint\Stockfish.dll
+c:\Users\johny\Projects\Solutions\Stockfish\obj\Debug\net9.0\Stockfish.pdb
+C:\Users\johny\Projects\Solutions\Stockfish\obj\Debug\net9.0\Stockfish.genruntimeconfig.cache
+C:\Users\johny\Projects\Solutions\Stockfish\obj\Debug\net9.0\ref\Stockfish.dll

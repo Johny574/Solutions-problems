@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\BFS\bin\Debug\net9.0\BFS.exe
+c:\Users\johny\Projects\BFS\bin\Debug\net9.0\BFS.deps.json
+c:\Users\johny\Projects\BFS\bin\Debug\net9.0\BFS.runtimeconfig.json
+c:\Users\johny\Projects\BFS\bin\Debug\net9.0\BFS.dll
+c:\Users\johny\Projects\BFS\bin\Debug\net9.0\BFS.pdb
+c:\Users\johny\Projects\BFS\obj\Debug\net9.0\BFS.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\BFS\obj\Debug\net9.0\BFS.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\BFS\obj\Debug\net9.0\BFS.AssemblyInfo.cs
+c:\Users\johny\Projects\BFS\obj\Debug\net9.0\BFS.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\BFS\obj\Debug\net9.0\BFS.dll
+c:\Users\johny\Projects\BFS\obj\Debug\net9.0\refint\BFS.dll
+c:\Users\johny\Projects\BFS\obj\Debug\net9.0\BFS.pdb
+c:\Users\johny\Projects\BFS\obj\Debug\net9.0\BFS.genruntimeconfig.cache
+c:\Users\johny\Projects\BFS\obj\Debug\net9.0\ref\BFS.dll

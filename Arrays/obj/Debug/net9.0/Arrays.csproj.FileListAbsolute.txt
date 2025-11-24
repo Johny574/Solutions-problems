@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\Arrays\bin\Debug\net9.0\Arrays.exe
+c:\Users\johny\Projects\Arrays\bin\Debug\net9.0\Arrays.deps.json
+c:\Users\johny\Projects\Arrays\bin\Debug\net9.0\Arrays.runtimeconfig.json
+c:\Users\johny\Projects\Arrays\bin\Debug\net9.0\Arrays.dll
+c:\Users\johny\Projects\Arrays\bin\Debug\net9.0\Arrays.pdb
+c:\Users\johny\Projects\Arrays\obj\Debug\net9.0\Arrays.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\Arrays\obj\Debug\net9.0\Arrays.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\Arrays\obj\Debug\net9.0\Arrays.AssemblyInfo.cs
+c:\Users\johny\Projects\Arrays\obj\Debug\net9.0\Arrays.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\Arrays\obj\Debug\net9.0\Arrays.dll
+c:\Users\johny\Projects\Arrays\obj\Debug\net9.0\refint\Arrays.dll
+c:\Users\johny\Projects\Arrays\obj\Debug\net9.0\Arrays.pdb
+c:\Users\johny\Projects\Arrays\obj\Debug\net9.0\Arrays.genruntimeconfig.cache
+c:\Users\johny\Projects\Arrays\obj\Debug\net9.0\ref\Arrays.dll

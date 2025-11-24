@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\minimumDistance\obj\Debug\net9.0\minimumDistance.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\minimumDistance\obj\Debug\net9.0\minimumDistance.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\minimumDistance\obj\Debug\net9.0\minimumDistance.AssemblyInfo.cs
+c:\Users\johny\Projects\minimumDistance\obj\Debug\net9.0\minimumDistance.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\minimumDistance\bin\Debug\net9.0\minimumDistance.exe
+c:\Users\johny\Projects\minimumDistance\bin\Debug\net9.0\minimumDistance.deps.json
+c:\Users\johny\Projects\minimumDistance\bin\Debug\net9.0\minimumDistance.runtimeconfig.json
+c:\Users\johny\Projects\minimumDistance\bin\Debug\net9.0\minimumDistance.dll
+c:\Users\johny\Projects\minimumDistance\bin\Debug\net9.0\minimumDistance.pdb
+c:\Users\johny\Projects\minimumDistance\obj\Debug\net9.0\minimumDistance.dll
+c:\Users\johny\Projects\minimumDistance\obj\Debug\net9.0\refint\minimumDistance.dll
+c:\Users\johny\Projects\minimumDistance\obj\Debug\net9.0\minimumDistance.pdb
+c:\Users\johny\Projects\minimumDistance\obj\Debug\net9.0\minimumDistance.genruntimeconfig.cache
+c:\Users\johny\Projects\minimumDistance\obj\Debug\net9.0\ref\minimumDistance.dll

@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\chocolatefeast\obj\Debug\net9.0\chocolatefeast.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\chocolatefeast\obj\Debug\net9.0\chocolatefeast.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\chocolatefeast\obj\Debug\net9.0\chocolatefeast.AssemblyInfo.cs
+c:\Users\johny\Projects\chocolatefeast\obj\Debug\net9.0\chocolatefeast.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\chocolatefeast\bin\Debug\net9.0\chocolatefeast.exe
+c:\Users\johny\Projects\chocolatefeast\bin\Debug\net9.0\chocolatefeast.deps.json
+c:\Users\johny\Projects\chocolatefeast\bin\Debug\net9.0\chocolatefeast.runtimeconfig.json
+c:\Users\johny\Projects\chocolatefeast\bin\Debug\net9.0\chocolatefeast.dll
+c:\Users\johny\Projects\chocolatefeast\bin\Debug\net9.0\chocolatefeast.pdb
+c:\Users\johny\Projects\chocolatefeast\obj\Debug\net9.0\chocolatefeast.dll
+c:\Users\johny\Projects\chocolatefeast\obj\Debug\net9.0\refint\chocolatefeast.dll
+c:\Users\johny\Projects\chocolatefeast\obj\Debug\net9.0\chocolatefeast.pdb
+c:\Users\johny\Projects\chocolatefeast\obj\Debug\net9.0\chocolatefeast.genruntimeconfig.cache
+c:\Users\johny\Projects\chocolatefeast\obj\Debug\net9.0\ref\chocolatefeast.dll

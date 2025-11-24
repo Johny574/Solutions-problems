@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\ACMICPCTeam\bin\Debug\net9.0\ACMICPCTeam.exe
+c:\Users\johny\Projects\ACMICPCTeam\bin\Debug\net9.0\ACMICPCTeam.deps.json
+c:\Users\johny\Projects\ACMICPCTeam\bin\Debug\net9.0\ACMICPCTeam.runtimeconfig.json
+c:\Users\johny\Projects\ACMICPCTeam\bin\Debug\net9.0\ACMICPCTeam.dll
+c:\Users\johny\Projects\ACMICPCTeam\bin\Debug\net9.0\ACMICPCTeam.pdb
+c:\Users\johny\Projects\ACMICPCTeam\obj\Debug\net9.0\ACMICPCTeam.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\ACMICPCTeam\obj\Debug\net9.0\ACMICPCTeam.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\ACMICPCTeam\obj\Debug\net9.0\ACMICPCTeam.AssemblyInfo.cs
+c:\Users\johny\Projects\ACMICPCTeam\obj\Debug\net9.0\ACMICPCTeam.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\ACMICPCTeam\obj\Debug\net9.0\ACMICPCTeam.dll
+c:\Users\johny\Projects\ACMICPCTeam\obj\Debug\net9.0\refint\ACMICPCTeam.dll
+c:\Users\johny\Projects\ACMICPCTeam\obj\Debug\net9.0\ACMICPCTeam.pdb
+c:\Users\johny\Projects\ACMICPCTeam\obj\Debug\net9.0\ACMICPCTeam.genruntimeconfig.cache
+c:\Users\johny\Projects\ACMICPCTeam\obj\Debug\net9.0\ref\ACMICPCTeam.dll

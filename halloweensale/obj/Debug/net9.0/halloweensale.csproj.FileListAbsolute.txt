@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\halloweensale\bin\Debug\net9.0\halloweensale.exe
+c:\Users\johny\Projects\halloweensale\bin\Debug\net9.0\halloweensale.deps.json
+c:\Users\johny\Projects\halloweensale\bin\Debug\net9.0\halloweensale.runtimeconfig.json
+c:\Users\johny\Projects\halloweensale\bin\Debug\net9.0\halloweensale.dll
+c:\Users\johny\Projects\halloweensale\bin\Debug\net9.0\halloweensale.pdb
+c:\Users\johny\Projects\halloweensale\obj\Debug\net9.0\halloweensale.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\halloweensale\obj\Debug\net9.0\halloweensale.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\halloweensale\obj\Debug\net9.0\halloweensale.AssemblyInfo.cs
+c:\Users\johny\Projects\halloweensale\obj\Debug\net9.0\halloweensale.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\halloweensale\obj\Debug\net9.0\halloweensale.dll
+c:\Users\johny\Projects\halloweensale\obj\Debug\net9.0\refint\halloweensale.dll
+c:\Users\johny\Projects\halloweensale\obj\Debug\net9.0\halloweensale.pdb
+c:\Users\johny\Projects\halloweensale\obj\Debug\net9.0\halloweensale.genruntimeconfig.cache
+c:\Users\johny\Projects\halloweensale\obj\Debug\net9.0\ref\halloweensale.dll

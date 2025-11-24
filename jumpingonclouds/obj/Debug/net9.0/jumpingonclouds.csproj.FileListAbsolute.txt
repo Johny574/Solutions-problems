@@ -1,0 +1,14 @@
+c:\Users\johny\Projects\jumpingonclouds\bin\Debug\net9.0\jumpingonclouds.exe
+c:\Users\johny\Projects\jumpingonclouds\bin\Debug\net9.0\jumpingonclouds.deps.json
+c:\Users\johny\Projects\jumpingonclouds\bin\Debug\net9.0\jumpingonclouds.runtimeconfig.json
+c:\Users\johny\Projects\jumpingonclouds\bin\Debug\net9.0\jumpingonclouds.dll
+c:\Users\johny\Projects\jumpingonclouds\bin\Debug\net9.0\jumpingonclouds.pdb
+c:\Users\johny\Projects\jumpingonclouds\obj\Debug\net9.0\jumpingonclouds.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\johny\Projects\jumpingonclouds\obj\Debug\net9.0\jumpingonclouds.AssemblyInfoInputs.cache
+c:\Users\johny\Projects\jumpingonclouds\obj\Debug\net9.0\jumpingonclouds.AssemblyInfo.cs
+c:\Users\johny\Projects\jumpingonclouds\obj\Debug\net9.0\jumpingonclouds.csproj.CoreCompileInputs.cache
+c:\Users\johny\Projects\jumpingonclouds\obj\Debug\net9.0\jumpingonclouds.dll
+c:\Users\johny\Projects\jumpingonclouds\obj\Debug\net9.0\refint\jumpingonclouds.dll
+c:\Users\johny\Projects\jumpingonclouds\obj\Debug\net9.0\jumpingonclouds.pdb
+c:\Users\johny\Projects\jumpingonclouds\obj\Debug\net9.0\jumpingonclouds.genruntimeconfig.cache
+c:\Users\johny\Projects\jumpingonclouds\obj\Debug\net9.0\ref\jumpingonclouds.dll
